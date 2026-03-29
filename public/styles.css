@@ -1655,41 +1655,51 @@ a:hover {
 }
 
 @media (max-width: 768px) {
-  html { scroll-padding-top: 80px; }
+  html { scroll-padding-top: 68px; }
 
   .nav-tagline { display: none; }
   .nav-top-actions { display: none; }
-  .nav-bar { display: none; }
 
-  .nav-top-inner { height: 60px; }
-  .brand-logo-img { height: 44px; }
-
-  .nav-links {
+  .nav-bar {
     display: none;
+  }
+
+  .nav-bar.mobile-open {
+    display: block;
     position: fixed;
     top: 60px;
     left: 0;
     right: 0;
     bottom: 0;
-    background: var(--bg);
-    flex-direction: column;
-    padding: 1rem;
-    gap: 0;
     z-index: 999;
+    background: #fff;
     overflow-y: auto;
-    border-top: 1px solid var(--border-light);
   }
 
-  .nav-links.open { display: flex; }
+  .nav-bar.mobile-open .container {
+    display: block;
+  }
 
-  .nav-links a {
-    padding: 1rem;
+  .nav-bar.mobile-open .nav-links {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-bar.mobile-open .nav-links a {
+    padding: 1rem 1.25rem;
     font-size: 1rem;
     color: var(--text);
     border-bottom: 1px solid var(--border-light);
   }
 
-  .nav-links a svg { display: none; }
+  .nav-bar.mobile-open .nav-links a:hover {
+    background: var(--bg-alt);
+  }
+
+  .nav-bar.mobile-open .nav-links a svg { display: none; }
+
+  .nav-top-inner { height: 60px; }
+  .brand-logo-img { height: 44px; }
 
   .burger { display: flex; }
 

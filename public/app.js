@@ -17,20 +17,20 @@ function initNavbar() {
 
 function initMobileMenu() {
   const burger = document.getElementById('burger');
-  const navLinks = document.getElementById('navLinks');
+  const navBar = document.querySelector('.nav-bar');
 
-  if (!burger || !navLinks) return;
+  if (!burger || !navBar) return;
 
   burger.addEventListener('click', () => {
     burger.classList.toggle('active');
-    navLinks.classList.toggle('open');
-    document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
+    navBar.classList.toggle('mobile-open');
+    document.body.style.overflow = navBar.classList.contains('mobile-open') ? 'hidden' : '';
   });
 
-  navLinks.querySelectorAll('a').forEach(link => {
+  navBar.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
       burger.classList.remove('active');
-      navLinks.classList.remove('open');
+      navBar.classList.remove('mobile-open');
       document.body.style.overflow = '';
     });
   });
