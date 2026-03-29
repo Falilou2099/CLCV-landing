@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLCV Essonne – Union Départementale 91 | Consommation, Logement, Cadre de Vie</title>
+  <meta name="description" content="CLCV Essonne (91) - Association de défense des consommateurs et usagers à Athis-Mons. Consommation, logement, alimentation, environnement.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <header class="navbar" id="navbar">
+    <!-- Barre haute : logo + tagline + CTA -->
+    <div class="nav-top">
+      <div class="container nav-top-inner">
+        <a href="/" class="nav-brand">
+          <img src="/logo-clcv.png" alt="CLCV – Consommation Logement Cadre de Vie" class="brand-logo-img">
+        </a>
+        <span class="nav-tagline">Association nationale de défense des consommateurs et usagers</span>
+        <div class="nav-top-actions">
+          <a href="#contact" class="btn btn-teal nav-cta">Adhérer à la CLCV</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Barre basse : navigation -->
+    <nav class="nav-bar">
+      <div class="container">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#accueil"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg> Accueil</a></li>
+          <li><a href="#missions"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Nos missions</a></li>
+          <li><a href="#actions"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg> Nos actions</a></li>
+          <li><a href="#actualites"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2"/></svg> Actualités</a></li>
+          <li><a href="#structures"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Nos structures</a></li>
+          <li><a href="#reseaux"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg> Agir ensemble</a></li>
+          <li><a href="#contact"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">Union Départementale Essonne (91)</div>
+      <h1>CLCV Essonne<br><span class="teal-text">Massy · Villiers-sur-Marne · Noisy-le-Grand · Rosny-sous-Bois</span></h1>
+      <p class="hero-desc">Consommation, logement, alimentation, cadre de vie — la CLCV MVNR vous écoute, vous conseille et vous défend sur les thématiques : <strong>consommation, environnement, logement, copropriété</strong>.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-teal btn-lg">Nous contacter</a>
+        <a href="#contact" class="btn btn-outline-teal btn-lg">Adhérer à la CLCV</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>1,3K</strong>
+          <span>Abonnés Facebook</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <strong>91</strong>
+          <span>Essonne, Île-de-France</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <strong>4</strong>
+          <span>Villes d'implantation</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <a href="#missions" aria-label="Défiler vers le bas">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════ MISSIONS ═══════════ -->
+  <section class="section" id="missions">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Qui sommes-nous</span>
+        <h2>Nos missions au service des consommateurs</h2>
+        <p class="section-desc">La CLCV Essonne agit dans 4 domaines clés pour protéger et informer les consommateurs et usagers du département.</p>
+      </div>
+      <div class="missions-grid">
+        <div class="mission-card">
+          <div class="mission-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Logement</h3>
+          <p>Accompagnement des locataires, copropriétaires et propriétaires. Contrôle des charges, médiation et aide juridique.</p>
+          <a href="https://www.clcv.org/logement" target="_blank" rel="noopener" class="card-link">En savoir plus →</a>
+        </div>
+        <div class="mission-card">
+          <div class="mission-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+          </div>
+          <h3>Consommation</h3>
+          <p>Défense de vos droits face aux litiges commerciaux, bancaires, télécoms et énergie. Conseils personnalisés.</p>
+          <a href="https://www.clcv.org/consommation" target="_blank" rel="noopener" class="card-link">En savoir plus →</a>
+        </div>
+        <div class="mission-card">
+          <div class="mission-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <h3>Alimentation</h3>
+          <p>Enquêtes sur les produits alimentaires, nutrition-santé, alimentation durable et alertes sanitaires.</p>
+          <a href="https://www.clcv.org/alimentation" target="_blank" rel="noopener" class="card-link">En savoir plus →</a>
+        </div>
+        <div class="mission-card">
+          <div class="mission-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <h3>Environnement / Santé</h3>
+          <p>Qualité de l'eau, prévention des déchets, transition énergétique et santé environnementale.</p>
+          <a href="https://www.clcv.org/environnement-sante" target="_blank" rel="noopener" class="card-link">En savoir plus →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ NOS COMBATS ═══════════ -->
+  <section class="section section-alt" id="actions">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Agir ensemble</span>
+        <h2>Ce que nous faisons en Essonne</h2>
+        <p class="section-desc">Combattre l'intolérance, être présent devant les autorités, se former, assistance juridique, défense de vos droits, lutte contre les discriminations.</p>
+      </div>
+      <div class="actions-grid">
+        <div class="action-card action-featured">
+          <div class="action-number">01</div>
+          <h3>Permanences juridiques</h3>
+          <p>Nos bénévoles vous accueillent pour des consultations gratuites sur vos droits de consommateur, locataire ou copropriétaire.</p>
+        </div>
+        <div class="action-card">
+          <div class="action-number">02</div>
+          <h3>Formations</h3>
+          <p>Sessions de formation sur le contrôle des charges locatives, les droits des consommateurs et l'alimentation.</p>
+        </div>
+        <div class="action-card">
+          <div class="action-number">03</div>
+          <h3>Médiation & litiges</h3>
+          <p>Accompagnement dans vos démarches amiables et contentieuses face aux professionnels et bailleurs.</p>
+        </div>
+        <div class="action-card">
+          <div class="action-number">04</div>
+          <h3>Défense de vos droits</h3>
+          <p>Assistance juridique et représentation pour protéger les intérêts des consommateurs et usagers essonniens.</p>
+        </div>
+        <div class="action-card">
+          <div class="action-number">05</div>
+          <h3>Lutte contre les discriminations</h3>
+          <p>Actions concrètes contre les inégalités et les pratiques discriminatoires dans la consommation et le logement.</p>
+        </div>
+        <div class="action-card">
+          <div class="action-number">06</div>
+          <h3>Festivités & lien social</h3>
+          <p>Organisation d'événements pour renforcer le lien social et mobiliser les citoyens autour de leurs droits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ACTUALITÉS NATIONALES ═══════════ -->
+  <section class="section" id="actualites">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">À la une</span>
+        <h2>Actualités CLCV</h2>
+        <p class="section-desc">Les dernières nouvelles et enquêtes du réseau national CLCV.</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card news-featured">
+          <div class="news-tag">Environnement</div>
+          <h3>Journée mondiale de l'eau – Prix, qualité et partage de l'eau</h3>
+          <p>À l'occasion de la Journée mondiale de l'eau, la CLCV fait le point sur les enjeux de 2026 : pollution, principe pollueur-payeur et transparence sanitaire.</p>
+          <div class="news-meta">
+            <time>22/03/2026</time>
+            <a href="https://www.clcv.org/articles/journee-mondiale-de-leau-prix-qualite-et-partage-de-leau" target="_blank" rel="noopener">Lire l'article →</a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-tag">Logement</div>
+          <h3>Comment installer une borne de recharge pour voiture électrique ?</h3>
+          <p>Les voitures électriques ont le vent en poupe. Installer une borne à domicile devient pratique et recommandé.</p>
+          <div class="news-meta">
+            <time>16/03/2026</time>
+            <a href="https://www.clcv.org/articles/comment-installer-une-borne-de-recharge-pour-voiture-electrique" target="_blank" rel="noopener">Lire →</a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-tag">Consommation</div>
+          <h3>Carburants : hausse des marges dans le raffinage et la distribution</h3>
+          <p>La CLCV constate une hausse des marges à plusieurs maillons de la chaîne des carburants.</p>
+          <div class="news-meta">
+            <time>11/03/2026</time>
+            <a href="https://www.clcv.org/articles/carburants-hausse-des-marges-dans-le-raffinage-et-la-distribution" target="_blank" rel="noopener">Lire →</a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-tag">Logement</div>
+          <h3>Achat immobilier : 4 erreurs à éviter lors de la visite</h3>
+          <p>Acheter un logement est un engagement majeur. Quelles erreurs éviter pour ne pas avoir de mauvaises surprises ?</p>
+          <div class="news-meta">
+            <time>09/03/2026</time>
+            <a href="https://www.clcv.org/articles/achat-immobilier-4-erreurs-eviter-lors-de-la-visite-du-logement" target="_blank" rel="noopener">Lire →</a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-tag">Alimentation</div>
+          <h3>Combien de sucre contient votre boisson préférée ?</h3>
+          <p>Sodas, thés glacés… Nous avons mesuré le nombre de morceaux de sucre contenus dans une canette de 33 cl.</p>
+          <div class="news-meta">
+            <time>04/03/2026</time>
+            <a href="https://www.clcv.org/articles/combien-de-sucre-contient-votre-boisson-preferee" target="_blank" rel="noopener">Lire →</a>
+          </div>
+        </article>
+      </div>
+      <div class="section-cta">
+        <a href="https://www.clcv.org/" target="_blank" rel="noopener" class="btn btn-outline-teal">Voir toutes les actualités sur clcv.org →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ RÉSEAUX SOCIAUX ═══════════ -->
+  <section class="section section-alt" id="social">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Suivez-nous</span>
+        <h2>Nos réseaux sociaux</h2>
+        <p class="section-desc">Retrouvez nos dernières publications, événements et prises de position sur Facebook et LinkedIn.</p>
+      </div>
+
+      <div class="social-tabs">
+        <button class="social-tab active" data-target="facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          Facebook
+        </button>
+        <button class="social-tab" data-target="linkedin">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </button>
+      </div>
+
+      <!-- Facebook feed — iframes individuels par post -->
+      <div class="social-feed active" id="feed-facebook">
+        <div class="social-embed-wrapper">
+          <div class="fb-posts-scroll">
+
+            <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid0iD9QNSiFx5eRSvsk2z1VgM6d9RRXkfRXmfrwpmeHiRxS9r3BB6g4QMaArXv6s4XZl%26id%3D100010361012603&show_text=true&width=500"
+              width="500" height="600" style="border:none;overflow:hidden" allowfullscreen="true" allow="encrypted-media" loading="lazy" title="Post Facebook 1"></iframe>
+
+            <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D2672312489790759%26set%3Da.1316436128711742&show_text=true&width=500"
+              width="500" height="600" style="border:none;overflow:hidden" allowfullscreen="true" allow="encrypted-media" loading="lazy" title="Post Facebook 2"></iframe>
+
+            <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D2672310709790937%26set%3Dpb.100010361012603.-2207520000&show_text=true&width=500"
+              width="500" height="600" style="border:none;overflow:hidden" allowfullscreen="true" allow="encrypted-media" loading="lazy" title="Post Facebook 3"></iframe>
+
+            <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D2672309399791068%26set%3Dpb.100010361012603.-2207520000&show_text=true&width=500"
+              width="500" height="600" style="border:none;overflow:hidden" allowfullscreen="true" allow="encrypted-media" loading="lazy" title="Post Facebook 4"></iframe>
+
+            <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D2672307623124579%26set%3Dpb.100010361012603.-2207520000&show_text=true&width=500"
+              width="500" height="600" style="border:none;overflow:hidden" allowfullscreen="true" allow="encrypted-media" loading="lazy" title="Post Facebook 5"></iframe>
+
+            <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D2669192706769404%26set%3Dpb.100010361012603.-2207520000&show_text=true&width=500"
+              width="500" height="600" style="border:none;overflow:hidden" allowfullscreen="true" allow="encrypted-media" loading="lazy" title="Post Facebook 6"></iframe>
+
+            <div class="fb-see-more">
+              <a href="https://www.facebook.com/profile.php?id=100010361012603" target="_blank" rel="noopener" class="btn btn-fb btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                Voir tous les posts sur Facebook
+              </a>
+            </div>
+          </div>
+
+          <div class="social-sidebar">
+            <div class="social-info-card">
+              <div class="social-info-icon fb-color">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </div>
+              <h4>Clcv Essonne</h4>
+              <p class="fb-followers">1,3K abonnés · 382 abonnements</p>
+              <div class="fb-contact-details">
+                <div class="fb-detail"><span>📍</span> 16 rue des Cameaux, 91200 Athis-Mons</div>
+                <div class="fb-detail"><span>📞</span> 06 60 39 60 36 / 09 82 60 68 14</div>
+                <div class="fb-detail"><span>✉️</span> ud91clcv@gmail.com</div>
+              </div>
+              <a href="https://www.facebook.com/profile.php?id=100010361012603" target="_blank" rel="noopener" class="btn btn-fb">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                Suivre sur Facebook
+              </a>
+            </div>
+            <div class="social-highlights">
+              <h4>Nos combats</h4>
+              <ul>
+                <li>Combattre l'intolérance</li>
+                <li>Être présent devant les autorités</li>
+                <li>Se former — assistance juridique</li>
+                <li>Défense de vos droits</li>
+                <li>Lutte contre les discriminations</li>
+                <li>Organiser des festivités</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LinkedIn feed -->
+      <div class="social-feed" id="feed-linkedin">
+        <div class="social-embed-wrapper">
+          <div class="linkedin-embed">
+            <div class="linkedin-posts" id="linkedinPosts">
+              <div class="li-post-card">
+                <div class="li-post-header">
+                  <div class="li-avatar">CLCV</div>
+                  <div>
+                    <strong>CLCV - Consommation Logement Cadre de Vie</strong>
+                    <span>Organisation à but non lucratif</span>
+                  </div>
+                </div>
+                <p>La CLCV fait le point sur les enjeux de l'eau en 2026 : pollution, principe pollueur-payeur et transparence sanitaire. À l'occasion de la Journée mondiale de l'eau, découvrez nos positions et revendications.</p>
+                <div class="li-post-footer">
+                  <span>22 mars 2026</span>
+                  <a href="https://www.linkedin.com/company/clcv/" target="_blank" rel="noopener">Voir sur LinkedIn →</a>
+                </div>
+              </div>
+              <div class="li-post-card">
+                <div class="li-post-header">
+                  <div class="li-avatar">CLCV</div>
+                  <div>
+                    <strong>CLCV - Consommation Logement Cadre de Vie</strong>
+                    <span>Organisation à but non lucratif</span>
+                  </div>
+                </div>
+                <p>Hausse des marges dans le raffinage et la distribution des carburants. La CLCV interpelle les pouvoirs publics pour plus de transparence et une juste répercussion des prix.</p>
+                <div class="li-post-footer">
+                  <span>11 mars 2026</span>
+                  <a href="https://www.linkedin.com/company/clcv/" target="_blank" rel="noopener">Voir sur LinkedIn →</a>
+                </div>
+              </div>
+              <div class="li-post-card">
+                <div class="li-post-header">
+                  <div class="li-avatar">CLCV</div>
+                  <div>
+                    <strong>CLCV - Consommation Logement Cadre de Vie</strong>
+                    <span>Organisation à but non lucratif</span>
+                  </div>
+                </div>
+                <p>Frais de succession bancaires : les banques facturent des frais parfois excessifs. La CLCV lance un appel à témoignages pour alimenter ses actions de plaidoyer.</p>
+                <div class="li-post-footer">
+                  <span>6 mars 2026</span>
+                  <a href="https://www.linkedin.com/company/clcv/" target="_blank" rel="noopener">Voir sur LinkedIn →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="social-sidebar">
+            <div class="social-info-card">
+              <div class="social-info-icon li-color">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </div>
+              <h4>CLCV sur LinkedIn</h4>
+              <p>Retrouvez nos analyses, études et prises de position sur les enjeux de la consommation.</p>
+              <a href="https://www.linkedin.com/company/clcv/" target="_blank" rel="noopener" class="btn btn-li">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                Suivre sur LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ VIGIE CONSO ═══════════ -->
+  <section class="section vigie-section">
+    <div class="container">
+      <div class="vigie-grid">
+        <div class="vigie-content">
+          <span class="section-tag">Vigie Conso</span>
+          <h2>La pratique d'un professionnel vous alerte ?</h2>
+          <p>Vous avez constaté une anomalie, une pratique douteuse ou un litige avec un professionnel ? Signalez-le via Vigie Conso.</p>
+          <a href="https://www.clcv.org" target="_blank" rel="noopener" class="btn btn-teal btn-lg">Faire un signalement</a>
+        </div>
+        <div class="vigie-visual">
+          <div class="vigie-card">
+            <div class="vigie-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h4>Protégez vos droits</h4>
+            <p>Chaque signalement contribue à améliorer les pratiques commerciales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ADHÉSION ═══════════ -->
+  <section class="section section-alt" id="adhesion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Adhésion</span>
+        <h2>Devenez adhérent de la CLCV</h2>
+        <p class="section-desc">Adhérer, c'est rejoindre et soutenir l'action de la CLCV. Nos juristes vous écoutent, vous conseillent et vous soutiennent.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="pricing-amount">20€<span>/an</span></div>
+          <h3>Contribution de soutien</h3>
+          <p>Soutien aux actions de la CLCV</p>
+          <ul>
+            <li>Abonnement d'un an</li>
+            <li>Magazine numérique <strong>Cadre de Vie</strong></li>
+            <li>(4 numéros)</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-teal">Choisir</a>
+        </div>
+        <div class="pricing-card pricing-popular">
+          <div class="pricing-badge">Populaire</div>
+          <div class="pricing-amount">48€<span>/an</span></div>
+          <h3>Adhésion CLCV+</h3>
+          <p>Adhésion complète avec accompagnement</p>
+          <ul>
+            <li>Abonnement d'un an</li>
+            <li>Magazine numérique <strong>Cadre de Vie</strong></li>
+            <li>(4 numéros)</li>
+            <li>Conseils juridiques personnalisés</li>
+          </ul>
+          <a href="#contact" class="btn btn-teal">Choisir</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-amount">42€<span>/an</span></div>
+          <h3>Adhésion CLCV copro</h3>
+          <p>Pour les copropriétaires</p>
+          <ul>
+            <li>Abonnement d'un an</li>
+            <li>Magazines numériques</li>
+            <li><strong>Cadre de Vie</strong> (4 numéros)</li>
+            <li>Accompagnement copropriété</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-teal">Choisir</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-amount">60€<span>/an</span></div>
+          <h3>Adhésion CLCV copro+</h3>
+          <p>Formule complète copropriété</p>
+          <ul>
+            <li>Abonnement d'un an</li>
+            <li>Magazines numériques</li>
+            <li><strong>Cadre de Vie</strong> (4 numéros)</li>
+            <li>Accompagnement complet</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-teal">Choisir</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ NOS STRUCTURES ═══════════ -->
+  <section class="section section-alt" id="structures">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nos implantations</span>
+        <h2>Structures CLCV en Essonne (91)</h2>
+        <p class="section-desc">Retrouvez l'union départementale et les unions locales qui vous accompagnent au quotidien. Cliquez sur une structure pour la localiser.</p>
+      </div>
+      <div class="map-structures-layout">
+        <div class="map-wrapper">
+          <div id="clcv-map"></div>
+        </div>
+        <div class="structures-list">
+          <div class="structure-card" role="button" tabindex="0" data-marker="ud" onclick="flyToMarker('ud')" onkeydown="if(event.key==='Enter')flyToMarker('ud')">
+            <div class="structure-badge hq">UD</div>
+            <div>
+              <strong>Union Départementale Essonne</strong>
+              <p>16 rue des Carneaux, 91200 Athis-Mons</p>
+            </div>
+          </div>
+          <div class="structure-card" role="button" tabindex="0" data-marker="ulis" onclick="flyToMarker('ulis')" onkeydown="if(event.key==='Enter')flyToMarker('ulis')">
+            <div class="structure-badge">UL</div>
+            <div>
+              <strong>CLCV Les Ulis – CA Paris-Saclay</strong>
+              <p>24 rue de Courdimanche, 91940 Les Ulis</p>
+              <span class="structure-contact">06 58 33 95 19 · clcv.lesulis@gmail.com</span>
+              <span class="structure-hours">1er & 3e mercredi (18h-20h), 1er samedi (10h-12h)</span>
+            </div>
+          </div>
+          <div class="structure-card" role="button" tabindex="0" data-marker="athis" onclick="flyToMarker('athis')" onkeydown="if(event.key==='Enter')flyToMarker('athis')">
+            <div class="structure-badge">UL</div>
+            <div>
+              <strong>CLCV Athis Juvisy Savigny</strong>
+              <p>16 rue des Carneaux, Appt 496, 91200 Athis-Mons</p>
+            </div>
+          </div>
+          <div class="structure-card" role="button" tabindex="0" data-marker="evry" onclick="flyToMarker('evry')" onkeydown="if(event.key==='Enter')flyToMarker('evry')">
+            <div class="structure-badge">UL</div>
+            <div>
+              <strong>UL CLCV Évry-Courcouronnes et ses environs</strong>
+              <p>1 rue Bel Air, 91000 Évry-Courcouronnes</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nous contacter</span>
+        <h2>Contactez la CLCV Essonne</h2>
+        <p class="section-desc">Besoin d'aide, d'un conseil ou envie de vous engager ? Remplissez le formulaire ou contactez-nous directement.</p>
+      </div>
+      <div class="contact-layout">
+        <!-- Formulaire de contact -->
+        <div class="contact-form-card">
+          <h3>Envoyez-nous un message</h3>
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-nom">Nom <span class="required">*</span></label>
+                <input type="text" id="contact-nom" name="nom" required placeholder="Votre nom">
+              </div>
+              <div class="form-group">
+                <label for="contact-prenom">Prénom <span class="required">*</span></label>
+                <input type="text" id="contact-prenom" name="prenom" required placeholder="Votre prénom">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-email">Email <span class="required">*</span></label>
+                <input type="email" id="contact-email" name="email" required placeholder="votre@email.com">
+              </div>
+              <div class="form-group">
+                <label for="contact-telephone">Téléphone</label>
+                <input type="tel" id="contact-telephone" name="telephone" placeholder="06 00 00 00 00">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-ville">Ville</label>
+              <input type="text" id="contact-ville" name="ville" placeholder="Votre ville">
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message <span class="required">*</span></label>
+              <textarea id="contact-message" name="message" rows="5" required placeholder="Décrivez votre demande..."></textarea>
+            </div>
+            <div id="contactFormStatus" class="form-status" style="display:none;"></div>
+            <button type="submit" class="btn btn-teal btn-lg form-submit-btn" id="contactSubmitBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Envoyer le message
+            </button>
+          </form>
+        </div>
+
+        <!-- Informations de contact -->
+        <div class="contact-info-side">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Adresse</h3>
+            <p>16 rue des Cameaux<br><strong>91200 Athis-Mons</strong></p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <h3>Téléphone</h3>
+            <p><a href="tel:+33660396036">06 60 39 60 36</a><br><a href="tel:+33982606814">09 82 60 68 14</a></p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <h3>Email</h3>
+            <p><a href="mailto:ud91clcv@gmail.com">ud91clcv@gmail.com</a><br><a href="mailto:clcv-mvnr@outlook.com">clcv-mvnr@outlook.com</a></p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Réseaux sociaux</h3>
+            <p>
+              <a href="https://www.facebook.com/profile.php?id=100010361012603" target="_blank" rel="noopener">Facebook – Clcv Essonne</a><br>
+              <a href="https://www.linkedin.com/company/clcv/" target="_blank" rel="noopener">LinkedIn – CLCV</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CTA ═══════════ -->
+  <section class="cta-section">
+    <div class="container cta-inner">
+      <h2>Rejoignez la CLCV Essonne</h2>
+      <p>En devenant adhérent, bénéficiez de conseils juridiques personnalisés, d'un abonnement à notre magazine et soutenez notre action pour la défense des consommateurs.</p>
+      <div class="cta-btns">
+        <a href="#contact" class="btn btn-white btn-lg">Adhérer en ligne</a>
+        <a href="http://localhost:3001" class="btn btn-outline-white btn-lg">S'inscrire à une formation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ MODAL CONFIRMATION ═══════════ -->
+  <div class="modal-overlay" id="confirmModal">
+    <div class="modal-card">
+      <div class="modal-icon">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <h3>Message envoyé !</h3>
+      <p>Merci pour votre demande. Un membre de notre équipe vous contactera dans les plus brefs délais.</p>
+      <button class="btn btn-teal" onclick="closeModal()">Compris</button>
+    </div>
+  </div>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">CLCV</div>
+          <p>Union Départementale Essonne (91)<br>16 rue des Cameaux, 91200 Athis-Mons<br>Association de défense des consommateurs et usagers</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=100010361012603" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/clcv/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#missions">Nos missions</a></li>
+            <li><a href="#actions">Nos actions</a></li>
+            <li><a href="#actualites">Actualités</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+33660396036">06 60 39 60 36</a></li>
+            <li><a href="tel:+33982606814">09 82 60 68 14</a></li>
+            <li><a href="mailto:ud91clcv@gmail.com">ud91clcv@gmail.com</a></li>
+            <li><a href="mailto:clcv-mvnr@outlook.com">clcv-mvnr@outlook.com</a></li>
+            <li><a href="http://localhost:3001">Inscription formation</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CLCV Union Départementale Essonne – 16 rue des Cameaux, 91200 Athis-Mons</p>
+        <div class="footer-legal">
+          <a href="https://www.clcv.org/mentions-legales" target="_blank" rel="noopener">Mentions légales</a>
+          <a href="https://www.clcv.org/politique-de-confidentialite" target="_blank" rel="noopener">Confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="/app.js"></script>
+  <script src="/map.js"></script>
+</body>
+</html>
